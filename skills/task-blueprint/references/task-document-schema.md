@@ -17,10 +17,12 @@ Use a `# Task` title with the task name. Organize applicable sections in this or
 3. **Requirements**, with stable IDs, and **user flows** and **system flows**
 4. **Data changes, interfaces and contracts, UI and interaction, security and authorization**
 5. **Edge cases and failure behavior, dependencies, compatibility and migration, rollout, observability**
-6. **Task-specific verification, implementation blueprint, acceptance criteria**
+6. **Testing and verification, implementation blueprint, acceptance criteria**
 7. **Risks, decision log, open questions**
 8. **Review baseline**
 
 Capture the repository path, planning branch and commit, established baseline branch and commit, and pre-existing dirty state in Review Baseline when available. State missing material baseline information explicitly. Keep existing implementation notes and review references during updates.
+
+Always include Testing and verification. Cite the applicable testing policy or user decision. Document the test cases and linked acceptance criteria, the steps to add, update, or run tests, and the commands, gates, and completion evidence. If testing is excluded or undecided, record the reason or pending decision and any applicable acceptance checks.
 
 In the decision log, use `DEC-n` IDs and include the question, basis, recommendation, alternatives and tradeoffs, decision status, final user choice when supplied, and supersession links where applicable. Distinguish pending from explicitly deferred questions. Omit irrelevant sections and unknown metadata values.
