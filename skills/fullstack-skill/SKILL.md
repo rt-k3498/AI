@@ -1,4 +1,0 @@
---- 
-name: fullstack-skill
-description: 
----

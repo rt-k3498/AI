@@ -1,0 +1,3 @@
+interface:
+  display_name: "Testing Definition"
+  short_description: "Define project testing policy from evidence and decisions"
