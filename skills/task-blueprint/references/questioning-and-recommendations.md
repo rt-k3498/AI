@@ -16,3 +16,5 @@ For each material decision, provide:
 Make recommendations proportional to the task. Explain uncertainty and prefer existing patterns when they are supported and suitable. If evidence is too weak for a responsible implementation recommendation, recommend the smallest useful investigation and explain what would change the answer. Keep recommendations provisional until approved. For a missing policy, propose a task-specific choice and ask for approval without treating it as a project standard.
 
 Record decision status, relevant alternatives, and the final user decision when supplied. Preserve deferrals and indicate their effect on readiness. Treat unanswered decisions as pending even when the user accepts other recommendations.
+
+## Everything must be clear and answered.

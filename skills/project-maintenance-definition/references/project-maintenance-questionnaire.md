@@ -2,6 +2,8 @@
 
 Evaluate all 40 topics. Establish relevance from evidence or user confirmation before omitting a topic. The listed options are prompts for discovery and do not confer defaults.
 
+## Everything must be clear and answered.
+
 ## Repository, tasks, and readiness
 
 1. **Identity and topology** — Is this a single repo, monorepo, or multi-repo project? Which repos and remotes are authoritative? Are forks, multiple remotes, submodules, LFS, independent versions, generated repos, or mirrors used? Where do separate contribution rules and nested instructions apply?

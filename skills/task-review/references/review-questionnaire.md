@@ -2,6 +2,8 @@
 
 Apply relevant groups to the diff and surrounding behavior. Use evidence to test assumptions.
 
+## Everything must be clear and answered.
+
 - **Scope** — Is required work missing? Are non-goals violated? Can changes, refactors, dependencies, and generated artifacts be attributed and justified? Is any behavior change unapproved?
 - **Correctness** — Do entry points produce the requested results and side effects? Are state transitions, ordering, calculations, absent and optional values, invalid states, retries, and repeated actions handled?
 - **Failure handling** — What happens at each dependency boundary or after partial completion? Are errors surfaced at the right layer? Can state become inconsistent? Are retryability, cleanup, recovery, and observability adequate?

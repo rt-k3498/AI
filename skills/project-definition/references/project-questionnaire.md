@@ -2,6 +2,8 @@
 
 Evaluate these prompts against repository evidence before asking the user. Batch material gaps and cite what is already known and what the answer would change. Use this as a discovery guide and keep the output focused on confirmed project information.
 
+## Everything must be clear and answered.
+
 ## What the project makes
 
 1. **Identity and purpose** — What is the project, what problem does it solve, and what outcome does it provide? Is the repository the complete system or one part of a larger product?

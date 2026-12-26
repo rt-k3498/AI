@@ -2,6 +2,8 @@
 
 Evaluate these topics for each selected database or schema. Trace schema definitions, migrations, runtime access paths, and deployment ownership.
 
+## Everything must be clear and answered.
+
 - **Environment** — Which engines, hosted services, environments, schemas, clients, ORMs, and migration tools are active? Which applications access each database, what controls the schema, and who or what may change it?
 - **Schema organization** — How are tables, views, functions, triggers, and other objects organized? What names and types apply? How are timestamps, money, identifiers, statuses, and structured values represented? When are semi-structured types appropriate and which patterns are avoided?
 - **Constraints and invariants** — Which rules belong in the database or application? How are required values, uniqueness, valid ranges, and valid states enforced? When are checks, triggers, generated columns, or functions used?

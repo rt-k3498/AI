@@ -2,6 +2,8 @@
 
 Evaluate these topics for each selected frontend application. Inspect active routes, build entry points, imports, configuration, and representative features before deciding what to ask.
 
+## Everything must be clear and answered.
+
 - **Environment** — What framework, language, runtime, and build system are active? Which packages and directories are authoritative? Which apps exist, what rendering modes does each use, and which browsers and devices are supported?
 - **Architecture** — How is code grouped by feature, route, layer, or component? Where do routes, features, shared components, hooks, services, utilities, and types belong? Which dependency directions, current patterns, and legacy boundaries apply?
 - **Components** — What differentiates pages, layouts, features, shared components, and primitives? When does a component stay local, become reusable, or split? What API rules govern controlled and uncontrolled components, compound components, context, render props, and hooks? Which patterns should be avoided?

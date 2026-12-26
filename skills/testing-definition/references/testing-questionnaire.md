@@ -2,6 +2,8 @@
 
 Evaluate all 33 topics after confirming scope. Use reliable evidence to answer what it establishes. Confirm applicability through evidence or user input before omitting a topic. These questions identify decisions and confer no testing requirements by themselves.
 
+## Everything must be clear and answered.
+
 ## Policy foundations
 
 1. **Goals** — Why does the project test? Which risks and damaging failures matter most? Which behavior needs stronger or lighter confidence? How do project type and maturity, correctness, regression prevention, development speed, safety, compatibility, user experience, and external obligations shape priorities?

@@ -2,6 +2,8 @@
 
 Evaluate these topics per selected backend service. Follow active transport entry points through business logic to persistence and integration boundaries.
 
+## Everything must be clear and answered.
+
 - **Environment** — Which services, languages, runtimes, frameworks, deployment models, and protocols exist? Is the architecture monolithic, modular, service-oriented, serverless, event-driven, or mixed? Which modules exemplify the current approach?
 - **Architecture** — Where do transport, application, domain, and infrastructure concerns belong? What dependency directions and access to persistence or SDKs are allowed? When are services, repositories, adapters, use cases, and domain models used? How are dependencies provided? Which patterns are current, legacy, or prohibited?
 - **API design** — Which API styles and contract sources are authoritative? How are routes, operations, inputs, outputs, filtering, sorting, and pagination structured? What status codes, envelopes, and external errors apply? How are versioning, compatibility, uploads, streaming, and long-running operations handled?

@@ -2,6 +2,8 @@
 
 Apply relevant sections in addition to the core questionnaire. A task can combine types.
 
+## Everything must be clear and answered.
+
 - **Feature** — Establish user value, journeys, functional boundaries, UI states, contract and data changes, compatibility, rollout and success indicators.
 - **Bug fix** — Capture reproducible steps and symptom, actual versus expected behavior and its authority, affected versions or environments, frequency and impact, confirmed cause or hypothesis, why safeguards missed it, related occurrences, smallest correct change, regression risk, and evidence. Without reproducible symptoms, scope an investigation with explicit exit criteria before calling the fix ready.
 - **Chore or maintenance** — Explain why now, behavior to preserve, operational or dependency impact, compatibility and cleanup boundaries, and completion evidence.

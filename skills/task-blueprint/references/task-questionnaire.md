@@ -2,6 +2,8 @@
 
 Evaluate every area for relevance. Answer from repository evidence or confirmed user intent before asking. Keep the document proportional and omit irrelevant sections.
 
+## Everything must be clear and answered.
+
 - **Identity** — Title, stable ID, requester if known, primary type and secondary characteristics, status, and affected domains.
 - **Problem and motivation** — Who is affected, what evidence supports the problem, why it matters, the cost of leaving it untouched, whether the task addresses a symptom, cause, or opportunity, and what outcome creates value.
 - **Current and desired behavior** — Active components, entry points, known limitations and workarounds, related tasks, what must remain stable, target actors and triggers, inputs, outputs, side effects, and what users and systems observe.
